@@ -159,6 +159,24 @@
    "primary": true,
    "button": "Купить",
    "visible": true
+  },
+  {
+   "id": "ofice",
+   "name": "Офис Фиро",
+   "short": "",
+   "badge": "Самое высокое здание на всем фокснеоне",
+   "color": "orange",
+   "image": "https://raw.githubusercontent.com/Hackentik/firo-data/main/img/mxqzr8te.png",
+   "fit": "cover",
+   "priceLabel": "Скоро",
+   "priceText": "",
+   "chips": [],
+   "stage": 3,
+   "stageNote": "",
+   "catalog": false,
+   "primary": false,
+   "button": "",
+   "visible": true
   }
  ],
  "flats": [

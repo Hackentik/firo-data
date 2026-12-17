@@ -149,7 +149,7 @@
    "badge": "Уже строится",
    "color": "orange",
    "image": "https://raw.githubusercontent.com/Hackentik/firo-data/main/img/mxqz7ppk.png",
-   "fit": "contain",
+   "fit": "cover",
    "priceLabel": "Цена",
    "priceText": "",
    "chips": [],

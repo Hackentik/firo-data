@@ -2,8 +2,8 @@
  "version": 1,
  "settings": {
   "telegram": "Hackentik",
-  "discount": 20,
-  "badge": "Скидка {discount}% на все квартиры",
+  "discount": 50,
+  "badge": "Новогодняя скидка {discount}% на все квартиры",
   "heroTitle": "Квартиры от крупнейшего застройщика Foxneon",
   "heroText": "Строим с самого начала Foxneon: уже год возводим жилые комплексы, меняем дома на квартиры и открываем новые кварталы.",
   "heroImage": "img/bering.png",

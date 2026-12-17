@@ -6,7 +6,7 @@
   "badge": "Новогодняя скидка {discount}% на все квартиры",
   "heroTitle": "Квартиры от крупнейшего застройщика Foxneon",
   "heroText": "Строим с самого начала Foxneon: уже год возводим жилые комплексы, меняем дома на квартиры и открываем новые кварталы.",
-  "heroImage": "https://raw.githubusercontent.com/Hackentik/firo-data/main/img/mxqzg7qz.png",
+  "heroImage": "https://raw.githubusercontent.com/Hackentik/firo-data/main/img/mxqzoi3k.png",
   "aboutTitle": "Фиро — это мы",
   "aboutText": [
    "Firo Development — застройщик Foxneon. Компания появилась в августе 2025 года, почти с самого начала сервера, и с тех пор не прекращала стройку.",
@@ -22,7 +22,7 @@
     "label": "жилых комплексов построено и строится"
    },
    {
-    "value": "3",
+    "value": "2",
     "label": "проекта скоро в работе"
    }
   ],
@@ -44,6 +44,12 @@
     "text": "Новый город на Foxneon и ЖК KRSK «Новый город — новый дом». Сдача примерно в начале ноября. На противоположном берегу появится ЖК «Европейский берег».",
     "linkText": "Смотреть квартиры →",
     "project": "krsk"
+   },
+   {
+    "title": "Фиро кампус",
+    "text": "",
+    "linkText": "Смотреть →",
+    "project": "Appart"
    }
   ],
   "footerNote": "Вымышленная компания в мире Minecraft-сервера. Не является публичной офертой. © 2025–2026 Firo Development"

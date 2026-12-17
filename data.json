@@ -135,6 +135,24 @@
    "primary": false,
    "button": "",
    "visible": true
+  },
+  {
+   "id": "Appart",
+   "name": "Фиро Аппартаменты 2.0",
+   "short": "",
+   "badge": "Уже строится",
+   "color": "gray",
+   "image": "https://raw.githubusercontent.com/Hackentik/firo-data/main/img/mxqz4buh.png",
+   "fit": "contain",
+   "priceLabel": "Скоро",
+   "priceText": "",
+   "chips": [],
+   "stage": 1,
+   "stageNote": "",
+   "catalog": false,
+   "primary": false,
+   "button": "",
+   "visible": true
   }
  ],
  "flats": [

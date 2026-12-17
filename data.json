@@ -65,7 +65,7 @@
     "40–134 м²",
     "скидка {discount}%"
    ],
-   "stage": 1,
+   "stage": 2,
    "stageNote": "Предзаказ открыт",
    "catalog": true,
    "primary": true,
@@ -74,8 +74,8 @@
   },
   {
    "id": "krsk",
-   "name": "ЖК KRSK",
-   "short": "KRSK (Курсокс)",
+   "name": "ЖК new KRSK",
+   "short": "new KRSK (Курсокс)",
    "badge": "Курсокс",
    "color": "blue",
    "image": "img/krsk.png",
@@ -86,7 +86,7 @@
     "новый город Курсокс",
     "сдача ~в начале ноября"
    ],
-   "stage": 2,
+   "stage": 3,
    "stageNote": "Сдача ~в начале ноября",
    "catalog": true,
    "primary": false,
@@ -116,49 +116,6 @@
    "visible": true
   },
   {
-   "id": "europe",
-   "name": "ЖК «Европейский берег»",
-   "short": "",
-   "badge": "Скоро стройка",
-   "color": "gray",
-   "image": "",
-   "fit": "cover",
-   "priceLabel": "Скоро",
-   "priceText": "напротив берега KRSK",
-   "chips": [
-    "Курсокс",
-    "европейский стиль",
-    "набережная"
-   ],
-   "stage": 0,
-   "stageNote": "Скоро начнём стройку",
-   "catalog": false,
-   "primary": false,
-   "button": "",
-   "visible": true
-  },
-  {
-   "id": "mfk",
-   "name": "МФК «Фокснеоновский»",
-   "short": "",
-   "badge": "Скоро стройка",
-   "color": "gray",
-   "image": "img/mfk.png",
-   "fit": "contain",
-   "priceLabel": "Скоро",
-   "priceText": "21 этаж и смотровая",
-   "chips": [
-    "многофункциональный комплекс",
-    "Foxneon"
-   ],
-   "stage": 0,
-   "stageNote": "Скоро начнём стройку",
-   "catalog": false,
-   "primary": false,
-   "button": "",
-   "visible": true
-  },
-  {
    "id": "admin",
    "name": "Администрация Фокснеона",
    "short": "",
@@ -172,7 +129,7 @@
     "общественное здание",
     "Foxneon"
    ],
-   "stage": 0,
+   "stage": 3,
    "stageNote": "Скоро начнём стройку",
    "catalog": false,
    "primary": false,

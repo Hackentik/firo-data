@@ -144,14 +144,14 @@
    "color": "orange",
    "image": "https://raw.githubusercontent.com/Hackentik/firo-data/main/img/mxqz7ppk.png",
    "fit": "contain",
-   "priceLabel": "Скоро",
+   "priceLabel": "Цена",
    "priceText": "",
    "chips": [],
    "stage": 1,
    "stageNote": "",
-   "catalog": false,
-   "primary": false,
-   "button": "",
+   "catalog": true,
+   "primary": true,
+   "button": "Купить",
    "visible": true
   }
  ],

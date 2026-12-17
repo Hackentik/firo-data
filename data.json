@@ -119,7 +119,7 @@
    "id": "admin",
    "name": "Администрация Фокснеона",
    "short": "",
-   "badge": "Скоро стройка",
+   "badge": "Сдан",
    "color": "gray",
    "image": "img/admin.png",
    "fit": "contain",

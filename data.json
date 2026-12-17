@@ -275,6 +275,42 @@
    "sold": false,
    "shape": "",
    "visible": true
+  },
+  {
+   "id": "fmxqz84sm",
+   "project": "Appart",
+   "title": "Маленькая",
+   "loc": "Подьезд 1",
+   "area": 0,
+   "price": 32,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "fmxqz8sr2",
+   "project": "Appart",
+   "title": "Средняя",
+   "loc": "1 Подьезд",
+   "area": 0,
+   "price": 48,
+   "final": false,
+   "sold": false,
+   "shape": "l",
+   "visible": true
+  },
+  {
+   "id": "fmxqz98xy",
+   "project": "Appart",
+   "title": "Большая",
+   "loc": "Подьезд 1",
+   "area": 0,
+   "price": 64,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
   }
  ],
  "promos": [

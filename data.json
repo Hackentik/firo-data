@@ -204,10 +204,10 @@
    "title": "Квартира в KRSK",
    "loc": "Курсокс · сдача ~в начале ноября",
    "area": 0,
-   "price": 25,
+   "price": 64,
    "final": false,
    "sold": false,
-   "shape": "",
+   "shape": "l",
    "visible": true
   },
   {

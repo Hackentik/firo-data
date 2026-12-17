@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "settings": {
+  "telegram": "Hackentik",
+  "discount": 20,
+  "badge": "Скидка {discount}% на все квартиры",
+  "heroTitle": "Квартиры от крупнейшего застройщика Foxneon",
+  "heroText": "Строим с самого начала Foxneon: уже год возводим жилые комплексы, меняем дома на квартиры и открываем новые кварталы.",
+  "heroImage": "img/bering.png",
+  "aboutTitle": "Фиро — это мы",
+  "aboutText": [
+   "Firo Development — застройщик Foxneon. Компания появилась в августе 2025 года, почти с самого начала сервера, и с тех пор не прекращала стройку.",
+   "Мы начинали на версии 1.16.5, перешли на 1.21.1 и продолжаем строить дома, в которых хочется жить: от уютных ЖК до небоскрёбов."
+  ],
+  "stats": [
+   {
+    "value": "1",
+    "label": "год работы с августа 2025"
+   },
+   {
+    "value": "5",
+    "label": "жилых комплексов построено и строится"
+   },
+   {
+    "value": "3",
+    "label": "проекта скоро в работе"
+   }
+  ],
+  "locations": [
+   {
+    "title": "Foxneon",
+    "text": "Основная локация: ЖК «Ванильный», будущий МФК «Фокснеоновский» и Администрация сервера.",
+    "linkText": "Смотреть проекты →",
+    "project": ""
+   },
+   {
+    "title": "Ротинг",
+    "text": "ЖК «Беринг в Ротинг»: два подъезда и пять планировок. Предзаказ открыт.",
+    "linkText": "Смотреть квартиры →",
+    "project": "bering"
+   },
+   {
+    "title": "Курсокс",
+    "text": "Новый город на Foxneon и ЖК KRSK «Новый город — новый дом». Сдача примерно в начале ноября. На противоположном берегу появится ЖК «Европейский берег».",
+    "linkText": "Смотреть квартиры →",
+    "project": "krsk"
+   }
+  ],
+  "footerNote": "Вымышленная компания в мире Minecraft-сервера. Не является публичной офертой. © 2025–2026 Firo Development"
+ },
+ "projects": [
+  {
+   "id": "bering",
+   "name": "Беринг в Ротинг",
+   "short": "Беринг в Ротинг",
+   "badge": "Предзаказ открыт",
+   "color": "orange",
+   "image": "img/bering.png",
+   "fit": "contain",
+   "priceLabel": "Цены",
+   "priceText": "",
+   "chips": [
+    "2 подъезда",
+    "5 планировок",
+    "40–134 м²",
+    "скидка {discount}%"
+   ],
+   "stage": 1,
+   "stageNote": "Предзаказ открыт",
+   "catalog": true,
+   "primary": true,
+   "button": "Выбрать квартиру",
+   "visible": true
+  },
+  {
+   "id": "krsk",
+   "name": "ЖК KRSK",
+   "short": "KRSK (Курсокс)",
+   "badge": "Курсокс",
+   "color": "blue",
+   "image": "img/krsk.png",
+   "fit": "contain",
+   "priceLabel": "Цены",
+   "priceText": "",
+   "chips": [
+    "новый город Курсокс",
+    "сдача ~в начале ноября"
+   ],
+   "stage": 2,
+   "stageNote": "Сдача ~в начале ноября",
+   "catalog": true,
+   "primary": false,
+   "button": "Выбрать квартиру",
+   "visible": true
+  },
+  {
+   "id": "vanilla",
+   "name": "ЖК «Ванильный»",
+   "short": "ЖК «Ванильный»",
+   "badge": "ЖК «Ванильный»",
+   "color": "green",
+   "image": "img/vanilla-3.jpg",
+   "fit": "cover",
+   "priceLabel": "Цены",
+   "priceText": "",
+   "chips": [
+    "3 подъезда",
+    "1-й подъезд выкуплен",
+    "обмен дома"
+   ],
+   "stage": 3,
+   "stageNote": "Подъезд 1 выкуплен",
+   "catalog": true,
+   "primary": false,
+   "button": "Выбрать квартиру",
+   "visible": true
+  },
+  {
+   "id": "europe",
+   "name": "ЖК «Европейский берег»",
+   "short": "",
+   "badge": "Скоро стройка",
+   "color": "gray",
+   "image": "",
+   "fit": "cover",
+   "priceLabel": "Скоро",
+   "priceText": "напротив берега KRSK",
+   "chips": [
+    "Курсокс",
+    "европейский стиль",
+    "набережная"
+   ],
+   "stage": 0,
+   "stageNote": "Скоро начнём стройку",
+   "catalog": false,
+   "primary": false,
+   "button": "",
+   "visible": true
+  },
+  {
+   "id": "mfk",
+   "name": "МФК «Фокснеоновский»",
+   "short": "",
+   "badge": "Скоро стройка",
+   "color": "gray",
+   "image": "img/mfk.png",
+   "fit": "contain",
+   "priceLabel": "Скоро",
+   "priceText": "21 этаж и смотровая",
+   "chips": [
+    "многофункциональный комплекс",
+    "Foxneon"
+   ],
+   "stage": 0,
+   "stageNote": "Скоро начнём стройку",
+   "catalog": false,
+   "primary": false,
+   "button": "",
+   "visible": true
+  },
+  {
+   "id": "admin",
+   "name": "Администрация Фокснеона",
+   "short": "",
+   "badge": "Скоро стройка",
+   "color": "gray",
+   "image": "img/admin.png",
+   "fit": "contain",
+   "priceLabel": "Скоро",
+   "priceText": "по заказу владельца сервера",
+   "chips": [
+    "общественное здание",
+    "Foxneon"
+   ],
+   "stage": 0,
+   "stageNote": "Скоро начнём стройку",
+   "catalog": false,
+   "primary": false,
+   "button": "",
+   "visible": true
+  }
+ ],
+ "flats": [
+  {
+   "id": "f1",
+   "project": "bering",
+   "title": "Квартира №1",
+   "loc": "ГП-1 · подъезд 1",
+   "area": 40,
+   "price": 30,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f2",
+   "project": "bering",
+   "title": "Квартира №2",
+   "loc": "ГП-1 · подъезд 1",
+   "area": 103,
+   "price": 64,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f3",
+   "project": "bering",
+   "title": "Квартира №3",
+   "loc": "ГП-1 · подъезд 1",
+   "area": 119,
+   "price": 74,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f4",
+   "project": "bering",
+   "title": "Квартира №4",
+   "loc": "ГП-1 · подъезд 2",
+   "area": 134,
+   "price": 96,
+   "final": false,
+   "sold": false,
+   "shape": "l",
+   "visible": true
+  },
+  {
+   "id": "f5",
+   "project": "bering",
+   "title": "Квартира №5",
+   "loc": "ГП-1 · подъезд 2",
+   "area": 80,
+   "price": 50,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f6",
+   "project": "krsk",
+   "title": "Квартира в KRSK",
+   "loc": "Курсокс · сдача ~в начале ноября",
+   "area": 0,
+   "price": 25,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f7",
+   "project": "vanilla",
+   "title": "Подъезд 1",
+   "loc": "Все квартиры выкуплены",
+   "area": 0,
+   "price": 0,
+   "final": false,
+   "sold": true,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f8",
+   "project": "vanilla",
+   "title": "Средняя квартира",
+   "loc": "Подъезд 2",
+   "area": 0,
+   "price": 64,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f9",
+   "project": "vanilla",
+   "title": "Большая квартира",
+   "loc": "Подъезд 2",
+   "area": 0,
+   "price": 80,
+   "final": false,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  },
+  {
+   "id": "f10",
+   "project": "vanilla",
+   "title": "Обычная квартира",
+   "loc": "Подъезд 3 · 72 м²",
+   "area": 72,
+   "price": 10,
+   "final": true,
+   "sold": false,
+   "shape": "",
+   "visible": true
+  }
+ ],
+ "promos": [
+  {
+   "title": "Скидка {discount}% на все квартиры",
+   "text": "Во всех проектах: цена на карточках уже указана со скидкой.",
+   "date": "2026-11-30",
+   "visible": true
+  },
+  {
+   "title": "Обмен дома на квартиру бесплатно",
+   "text": "Подберём квартиру в той же локации и с той же площадью.",
+   "date": "2026-12-31",
+   "visible": true
+  },
+  {
+   "title": "Предзаказ в «Беринг в Ротинг»",
+   "text": "Зафиксируйте цену до начала сдачи подъездов.",
+   "date": "2026-10-31",
+   "visible": true
+  }
+ ],
+ "history": [
+  {
+   "date": "Август 2025",
+   "title": "Создание Firo Development",
+   "text": "Компания основана почти с самого начала Foxneon.",
+   "soon": false
+  },
+  {
+   "date": "Август 2025",
+   "title": "ЖК «Фиро Аппартамент»",
+   "text": "Начало стройки на недавно закрытой версии 1.16.5.",
+   "soon": false
+  },
+  {
+   "date": "Декабрь 2025",
+   "title": "ЖК «Новый»",
+   "text": "Начало стройки нового жилого комплекса.",
+   "soon": false
+  },
+  {
+   "date": "Весна 2026",
+   "title": "Переход на 1.21.1 и ЖК «Ванильный»",
+   "text": "Перенесли работу на новую версию и начали стройку «Ванильного».",
+   "soon": false
+  },
+  {
+   "date": "Октябрь 2026",
+   "title": "«Беринг в Ротинг»",
+   "text": "Начало стройки, предзаказ квартир официально открыт.",
+   "soon": false
+  },
+  {
+   "date": "Скоро",
+   "title": "ЖК «Европейский берег», МФК «Фокснеоновский» и Администрация Фокснеона",
+   "text": "Европейский берег напротив берега KRSK в Курсоксе, 21 этаж со смотровой и здание администрации по заказу владельца сервера.",
+   "soon": true
+  }
+ ],
+ "values": [
+  {
+   "title": "Думаем о жителях",
+   "text": "Строим дома под реальные сценарии жизни на сервере: удобные входы, свет, дворы и вид из окон."
+  },
+  {
+   "title": "Строим качественно",
+   "text": "Контролируем каждый этап: от каркаса и остекления до внутренней отделки и подсветки."
+  },
+  {
+   "title": "Держим сроки",
+   "text": "Называем реальные даты сдачи и сообщаем о каждом этапе, как с домами в Курсоксе."
+  },
+  {
+   "title": "Растём вместе с сервером",
+   "text": "Начали почти с первых дней Foxneon и развиваемся вместе с ним: от 1.16.5 до 1.21.1."
+  }
+ ]
+}
